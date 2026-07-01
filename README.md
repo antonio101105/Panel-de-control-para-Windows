@@ -21,3 +21,12 @@ Este proyecto resuelve los conflictos clásicos de hilos de WMI en entornos Flas
 - **Backend:** Python 3.x, Flask, Psutil
 - **Frontend:** HTML5, Tailwind CSS
 - **Integración del Sistema:** Windows PowerShell (vía `subprocess`), CIM/WMI
+
+## 📸 Vista Previa (Screenshots)
+
+Aquí puedes ver el aspecto visual del dashboard web en su interfaz con modo oscuro estricto:
+
+<img width="1325" height="836" alt="image" src="https://github.com/user-attachments/assets/025af4e8-83bc-4293-938d-78e5ea09a84b" />
+
+<img width="1100" height="254" alt="image" src="https://github.com/user-attachments/assets/827b1682-14a3-4349-bec6-7d7ac3f75b5b" />
+
